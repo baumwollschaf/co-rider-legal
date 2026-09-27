@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Privacy policy for the Co-Rider Android app.">
+  <title>Co-Rider Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+      --accent: #087f9c;
+      --surface: #f4f7f8;
+      --border: #d8e1e4;
+      --muted: #526169;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: #fff;
+      color: #172126;
+    }
+
+    main {
+      width: min(100% - 2rem, 48rem);
+      margin: 0 auto;
+      padding: 3rem 0 4rem;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 2rem;
+      padding-bottom: 1.5rem;
+    }
+
+    h1, h2 { line-height: 1.25; }
+    h1 { margin: 0 0 .5rem; font-size: clamp(2rem, 7vw, 3rem); }
+    h2 { margin: 2rem 0 .65rem; font-size: 1.25rem; }
+    p, ul { margin: .65rem 0; }
+    a { color: var(--accent); }
+
+    .summary {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 1rem;
+      padding: 1rem 1.2rem;
+    }
+
+    .meta { color: var(--muted); }
+
+    footer {
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      margin-top: 2.5rem;
+      padding-top: 1.25rem;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      body { background: #101618; color: #e7eef0; }
+      :root {
+        --accent: #5ad7f2;
+        --surface: #172125;
+        --border: #344349;
+        --muted: #aab9be;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Co-Rider Privacy Policy</h1>
+      <p class="meta">Effective date: September 27, 2026</p>
+    </header>
+
+    <section class="summary" aria-label="Summary">
+      <strong>In short:</strong> Co-Rider has no account, advertising, analytics,
+      backend, or cloud service. Imported GPX files are processed and stored locally
+      on your device. Co-Rider does not send your data to the developer.
+    </section>
+
+    <h2>Who provides Co-Rider?</h2>
+    <p>
+      Co-Rider is provided by Ralph Dietrich. Privacy questions can be submitted through
+      the <a href="https://github.com/baumwollschaf/co-rider-legal/issues">Co-Rider legal issue tracker</a>.
+      Please do not include private GPX files or other sensitive information in a public issue.
+    </p>
+
+    <h2>Data processed by the app</h2>
+    <p>
+      When you choose a GPX file through Android's system file picker, Co-Rider reads the
+      file to display route details and prepare a route for Google Maps. A GPX file may
+      contain geographic coordinates, elevation values, timestamps, and names supplied by
+      you or by the software that created it.
+    </p>
+    <p>
+      Co-Rider copies imported GPX files to the app's private internal storage. It also stores
+      up to ten recent-route entries, the currently active route, and app settings such as the
+      selected appearance. Older route entries and their internal file copies are removed when
+      the ten-route limit is exceeded.
+    </p>
+
+    <h2>No developer collection or tracking</h2>
+    <p>
+      Co-Rider does not transmit GPX files or app usage data to the developer. It contains no
+      advertising SDK, analytics SDK, account system, remote database, or developer-operated
+      server. It does not request access to your device's current location.
+    </p>
+
+    <h2>Opening a route in Google Maps</h2>
+    <p>
+      Co-Rider is not a navigation service. When you explicitly select
+      <strong>Open in Google Maps</strong>, Co-Rider creates a Google Maps directions link from
+      the route's start, destination, and selected route-shaping coordinates and asks Android
+      to open it in Google Maps or another compatible app. This deliberate action transfers
+      those coordinates to the app or service you choose. Co-Rider does not receive navigation
+      or usage data back.
+    </p>
+    <p>
+      Once the route is handed over, that third party processes it under its own terms and
+      privacy policy. For Google Maps, see the
+      <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
+    </p>
+
+    <h2>Permissions and file access</h2>
+    <p>
+      GPX files are selected through Android's Storage Access Framework. Co-Rider does not
+      request broad access to all files on your device. Android app backup is disabled for
+      Co-Rider.
+    </p>
+
+    <h2>Retention and deletion</h2>
+    <p>
+      Local route data remains on your device until it is displaced by the ten-route history
+      limit, you clear Co-Rider's app storage in Android settings, or you uninstall the app.
+      Clearing app storage or uninstalling Co-Rider deletes all data held in its private app
+      storage. Co-Rider has no server-side copy to delete.
+    </p>
+
+    <h2>Security</h2>
+    <p>
+      Imported files and settings are kept in Android's private app storage. No method of
+      storage can be guaranteed to be completely secure, but Co-Rider minimizes exposure by
+      keeping route data on the device and not operating a backend.
+    </p>
+
+    <h2>Children</h2>
+    <p>
+      Co-Rider is intended for licensed road users aged 16 and over and is not directed to
+      children. The app does not knowingly collect personal information from children or from
+      any other user.
+    </p>
+
+    <h2>Changes to this policy</h2>
+    <p>
+      This policy may be updated when Co-Rider's functionality or legal obligations change.
+      The effective date at the top of this page identifies the current version.
+    </p>
+
+    <footer>
+      <p>Co-Rider · Privacy-first GPX handoff for Google Maps</p>
+    </footer>
+  </main>
+</body>
+</html>
